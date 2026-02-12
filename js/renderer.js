@@ -7,7 +7,7 @@ export function render(game) {
 
     for (let y = 0; y < game.height; y++) {
         for (let x = 0; x < game.width; x++) {
-            if (x === game.player.x && y === arguments.player.y) {
+            if (x === game.player.x && y === game.player.y) {
                 // If the tile = the player position, then display @
                 output += "@"
             } else {
